@@ -7,3 +7,4 @@ cv.imshow('Image', img)
 cv.waitKey(0)
 
 cv.destroyAllWindows()
+print("Image read successfully")
