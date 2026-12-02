@@ -1,6 +1,6 @@
 import cv2 as cv
 # Reading videos
-capture = cv.VideoCapture('./videos/v1.mp4')
+capture = cv.VideoCapture('./videos/v2.mp4')
 
 while True:
     isTrue, frame = capture.read()
